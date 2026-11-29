@@ -476,10 +476,12 @@ summary:focus-visible {
   line-height: 1.4;
 }
 
+.paper-abstract,
 .bio {
   margin-top: 1.35rem;
 }
 
+.paper-abstract h4,
 .bio h4 {
   margin: 0 0 0.5rem;
   font-size: 0.72rem;
@@ -487,11 +489,15 @@ summary:focus-visible {
   text-transform: uppercase;
 }
 
+.paper-abstract p,
 .bio p {
   margin: 0;
   color: var(--muted);
-  font-size: 0.82rem;
   line-height: 1.55;
+}
+
+.bio p {
+  font-size: 0.82rem;
 }
 
 .profile-link {
