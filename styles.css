@@ -366,10 +366,6 @@ summary:focus-visible {
   object-position: center;
 }
 
-.featured-image-sankalp {
-  object-position: 76% center;
-}
-
 .featured-image-wrap {
   aspect-ratio: 4 / 5;
   align-self: start;
@@ -517,7 +513,7 @@ summary:focus-visible {
 
 .upcoming-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
   margin-top: 4rem;
 }
@@ -541,6 +537,14 @@ summary:focus-visible {
   height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
+}
+
+.past-seminar-card + .past-seminar-card {
+  margin-top: 1rem;
+}
+
+.past-seminar-card > .past-photo-sankalp {
+  object-position: 76% center;
 }
 
 .past-seminar-card h3 {
@@ -852,15 +856,6 @@ summary:focus-visible {
   .featured-image {
     object-fit: contain;
     object-position: center 38%;
-  }
-
-  .featured-image-sankalp {
-    object-fit: cover;
-    object-position: 76% center;
-  }
-
-  .upcoming-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .contact-inner {
